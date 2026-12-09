@@ -1,0 +1,811 @@
+[Wed Dec  9 17:20:34 2026] PHP 8.6.0 Development Server (http://127.0.0.1:8080) started
+[Wed Dec  9 17:20:36 2026] 127.0.0.1:55398 Accepted
+[Wed Dec  9 17:20:37 2026] 127.0.0.1:55398 [200]: GET /index.php
+[Wed Dec  9 17:20:37 2026] 127.0.0.1:55398 Closing
+[Wed Dec  9 17:20:43 2026] 127.0.0.1:55403 Accepted
+[Wed Dec  9 17:20:43 2026] 127.0.0.1:55403 [200]: GET /index.php
+[Wed Dec  9 17:20:43 2026] 127.0.0.1:55403 Closing
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61982 Accepted
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61982 [200]: GET /index.php
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61982 Closing
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:64332 Accepted
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:64332 [200]: GET /css/style.css
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:64332 Closing
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61238 Accepted
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61238 [200]: GET /favicon.ico
+[Wed Dec  9 17:20:49 2026] 127.0.0.1:61238 Closing
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58759 Accepted
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58759 [200]: GET /index.php
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58759 Closing
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58762 Accepted
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58762 [200]: GET /index.php?page=2
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58762 Closing
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58764 Accepted
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58764 [200]: GET /index.php?page=3
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58764 Closing
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58766 Accepted
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58766 [200]: GET /index.php?genre=1
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58766 Closing
+[Wed Dec  9 17:22:54 2026] 127.0.0.1:58770 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58770 [200]: GET /index.php?author=5
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58770 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58772 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58772 [200]: GET /index.php?publisher=5
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58772 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58774 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58774 [200]: GET /index.php?year_min=2000
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58774 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58776 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58776 [200]: GET /index.php?q=%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D0%BE
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58776 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58778 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58778 [200]: GET /index.php?sort=price&dir=desc
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58778 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58780 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58780 [200]: GET /index.php?sort=year&dir=asc
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58780 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58782 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58782 [200]: GET /index.php?year_min=1900&year_max=2000&sort=price&dir=asc
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58782 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58784 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58784 [200]: GET /book.php?id=1
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58784 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58786 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58786 [200]: GET /book.php?id=9
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58786 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58788 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58788 [404]: GET /book.php?id=99999
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58788 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58790 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58790 [302]: GET /admin/index.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58790 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58791 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58791 [200]: GET /login.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58791 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58792 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58792 [200]: GET /register.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58792 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58793 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58793 [200]: POST /register.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58793 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58794 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58794 [200]: POST /register.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58794 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58796 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58796 [200]: POST /register.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58796 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58798 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58798 [302]: POST /register.php
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58798 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58800 Accepted
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58800 [200]: GET /login.php?login=qa_20261209_172254
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58800 Closing
+[Wed Dec  9 17:22:55 2026] 127.0.0.1:58801 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58801 [302]: POST /login.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58801 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58803 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58803 [200]: GET /index.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58803 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58805 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58805 [200]: GET /book.php?id=1
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58805 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58807 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58807 [302]: POST /book.php?id=1
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58807 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58809 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58809 [200]: GET /book.php?id=1
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58809 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58811 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58811 [302]: GET /admin/comments.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58811 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58813 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58813 [302]: GET /login.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58813 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58815 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58815 [200]: GET /index.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58815 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58817 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58817 [200]: GET /login.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58817 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58818 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58818 [302]: POST /login.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58818 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58820 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58820 [200]: GET /admin/index.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58820 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58822 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58822 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58822 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58824 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58824 [302]: POST /admin/comments.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58824 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58826 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58826 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58826 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58828 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58828 [200]: GET /book.php?id=1
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58828 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58830 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58830 [200]: GET /admin/edit.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58830 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58832 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58832 [200]: POST /admin/edit.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58832 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58834 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58834 [302]: POST /admin/edit.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58834 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58836 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58836 [200]: GET /admin/index.php
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58836 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58838 Accepted
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58838 [200]: GET /book.php?id=16
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58838 Closing
+[Wed Dec  9 17:22:56 2026] 127.0.0.1:58840 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58840 [200]: GET /admin/edit.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58840 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58842 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58842 [200]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58842 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58844 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58844 [302]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58844 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58846 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58846 [200]: GET /admin/index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58846 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58848 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58848 [200]: GET /book.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58848 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58850 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58850 [405]: GET /admin/delete.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58850 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58852 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58852 [302]: POST /admin/delete.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58852 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58854 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58854 [200]: GET /admin/index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58854 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58856 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58856 [404]: GET /book.php?id=16
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58856 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58858 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58858 [403]: POST /admin/delete.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58858 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58860 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58860 [200]: GET /book.php?id=1
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58860 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58862 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58862 [200]: GET /book.php?id=2
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58862 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58864 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58864 [302]: POST /book.php?id=2
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58864 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58866 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58866 [200]: GET /book.php?id=2
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58866 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58868 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58868 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58868 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58870 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58870 [302]: POST /admin/comments.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58870 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58872 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58872 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58872 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58874 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58874 [200]: GET /book.php?id=2
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58874 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58876 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58876 [200]: GET /admin/index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58876 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58878 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58878 [302]: POST /logout.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58878 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58879 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58879 [200]: GET /index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58879 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58881 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58881 [302]: GET /admin/index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58881 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58882 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58882 [200]: GET /login.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58882 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58883 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58883 [200]: GET /index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58883 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58885 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58885 [302]: POST /logout.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58885 Closing
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58886 Accepted
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58886 [200]: GET /index.php
+[Wed Dec  9 17:22:57 2026] 127.0.0.1:58886 Closing
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58516 Accepted
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58516 [200]: GET /index.php
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58516 Closing
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58518 Accepted
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58518 [200]: GET /index.php?page=2
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58518 Closing
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58520 Accepted
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58520 [200]: GET /index.php?page=3
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58520 Closing
+[Wed Dec  9 17:23:22 2026] 127.0.0.1:58522 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58522 [200]: GET /index.php?genre=1
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58522 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58524 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58524 [200]: GET /index.php?author=5
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58524 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58526 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58526 [200]: GET /index.php?publisher=5
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58526 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58528 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58528 [200]: GET /index.php?year_min=2000
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58528 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58530 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58530 [200]: GET /index.php?q=%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D0%BE
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58530 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58532 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58532 [200]: GET /index.php?sort=price&dir=desc
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58532 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58534 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58534 [200]: GET /index.php?sort=year&dir=asc
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58534 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58536 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58536 [200]: GET /index.php?year_min=1900&year_max=2000&sort=price&dir=asc
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58536 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58538 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58538 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58538 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58540 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58540 [200]: GET /book.php?id=9
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58540 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58542 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58542 [404]: GET /book.php?id=99999
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58542 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58544 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58544 [302]: GET /admin/index.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58544 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58545 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58545 [200]: GET /login.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58545 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58546 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58546 [200]: GET /register.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58546 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58547 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58547 [200]: POST /register.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58547 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58548 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58548 [200]: POST /register.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58548 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58550 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58550 [200]: POST /register.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58550 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58552 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58552 [302]: POST /register.php
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58552 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58554 Accepted
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58554 [200]: GET /login.php?login=qa_20261209_172322
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58554 Closing
+[Wed Dec  9 17:23:23 2026] 127.0.0.1:58555 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58555 [302]: POST /login.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58555 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58557 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58557 [200]: GET /index.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58557 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58559 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58559 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58559 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58561 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58561 [302]: POST /book.php?id=1
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58561 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58563 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58563 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58563 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58565 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58565 [302]: GET /admin/comments.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58565 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58567 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58567 [302]: GET /login.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58567 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58569 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58569 [200]: GET /index.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58569 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58571 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58571 [200]: GET /login.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58571 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58572 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58572 [302]: POST /login.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58572 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58574 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58574 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58574 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58576 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58576 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58576 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58578 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58578 [302]: POST /admin/comments.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58578 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58580 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58580 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58580 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58582 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58582 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58582 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58584 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58584 [200]: GET /admin/edit.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58584 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58587 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58587 [200]: POST /admin/edit.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58587 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58589 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58589 [302]: POST /admin/edit.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58589 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58591 Accepted
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58591 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58591 Closing
+[Wed Dec  9 17:23:24 2026] 127.0.0.1:58594 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58594 [200]: GET /book.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58594 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58597 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58597 [200]: GET /admin/edit.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58597 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58599 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58599 [200]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58599 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58601 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58601 [302]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58601 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58603 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58603 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58603 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58605 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58605 [200]: GET /book.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58605 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58607 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58607 [405]: GET /admin/delete.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58607 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58609 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58609 [302]: POST /admin/delete.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58609 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58611 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58611 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58611 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58613 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58613 [404]: GET /book.php?id=16
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58613 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58615 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58615 [403]: POST /admin/delete.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58615 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58617 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58617 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58617 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58619 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58619 [200]: GET /book.php?id=2
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58619 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58621 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58621 [302]: POST /book.php?id=2
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58621 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58623 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58623 [200]: GET /book.php?id=2
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58623 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58625 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58625 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58625 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58627 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58627 [302]: POST /admin/comments.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58627 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58629 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58629 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58629 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58631 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58631 [200]: GET /book.php?id=2
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58631 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58633 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58633 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58633 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58635 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58635 [302]: POST /logout.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58635 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58636 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58636 [200]: GET /index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58636 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58638 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58638 [302]: GET /admin/index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58638 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58639 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58639 [200]: GET /login.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58639 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58640 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58640 [200]: GET /index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58640 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58642 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58642 [302]: POST /logout.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58642 Closing
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58643 Accepted
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58643 [200]: GET /index.php
+[Wed Dec  9 17:23:25 2026] 127.0.0.1:58643 Closing
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:62741 Accepted
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:62741 [200]: GET /index.php
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:62741 Closing
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:61301 Accepted
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:61301 [200]: GET /css/style.css
+[Wed Dec  9 17:23:44 2026] 127.0.0.1:61301 Closing
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:51336 Accepted
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:51336 [200]: GET /favicon.ico
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:51336 Closing
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52884 Accepted
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52884 [200]: GET /book.php?id=1
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52884 Closing
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52248 Accepted
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52248 [200]: GET /css/style.css
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:52248 Closing
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:60615 Accepted
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:60615 [200]: GET /favicon.ico
+[Wed Dec  9 17:23:45 2026] 127.0.0.1:60615 Closing
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:53032 Accepted
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:53032 [200]: GET /login.php
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:53032 Closing
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:56302 Accepted
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:56302 [200]: GET /css/style.css
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:56302 Closing
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:50563 Accepted
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:50563 [200]: GET /favicon.ico
+[Wed Dec  9 17:23:46 2026] 127.0.0.1:50563 Closing
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:61083 Accepted
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:61083 [200]: GET /register.php
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:61083 Closing
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53383 Accepted
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53383 [200]: GET /css/style.css
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53383 Closing
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53083 Accepted
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53083 [200]: GET /favicon.ico
+[Wed Dec  9 17:23:47 2026] 127.0.0.1:53083 Closing
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:53768 Accepted
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:53768 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Findex.php
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:53768 Closing
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:62512 Accepted
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:62512 [200]: GET /admin/index.php
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:62512 Closing
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:55563 Accepted
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:55563 [200]: GET /css/style.css
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:55563 Closing
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:63138 Accepted
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:63138 [200]: GET /favicon.ico
+[Wed Dec  9 17:23:59 2026] 127.0.0.1:63138 Closing
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56149 Accepted
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56149 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Fedit.php%3Fid%3D1
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56149 Closing
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56563 Accepted
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56563 [200]: GET /admin/edit.php?id=1
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:56563 Closing
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:57261 Accepted
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:57261 [200]: GET /css/style.css
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:57261 Closing
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:55864 Accepted
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:55864 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:00 2026] 127.0.0.1:55864 Closing
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:58745 Accepted
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:58745 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Fcomments.php%3Fstatus%3Dpending
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:58745 Closing
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:57686 Accepted
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:51362 Accepted
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:57686 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:57686 Closing
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:51362 [200]: GET /css/style.css
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:51362 Closing
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:55471 Accepted
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:55471 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:01 2026] 127.0.0.1:55471 Closing
+[Wed Dec  9 17:24:27 2026] 127.0.0.1:53020 Accepted
+[Wed Dec  9 17:24:27 2026] 127.0.0.1:53020 [200]: GET /index.php
+[Wed Dec  9 17:24:27 2026] 127.0.0.1:53020 Closing
+[Wed Dec  9 17:24:27 2026] 127.0.0.1:64613 Accepted
+[Wed Dec  9 17:24:28 2026] 127.0.0.1:64613 [200]: GET /css/style.css
+[Wed Dec  9 17:24:28 2026] 127.0.0.1:64613 Closing
+[Wed Dec  9 17:24:28 2026] 127.0.0.1:59779 Accepted
+[Wed Dec  9 17:24:28 2026] 127.0.0.1:59779 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:28 2026] 127.0.0.1:59779 Closing
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:60878 Accepted
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:60878 [200]: GET /book.php?id=1
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:60878 Closing
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49422 Accepted
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49422 [200]: GET /css/style.css
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49422 Closing
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49570 Accepted
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49570 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:29 2026] 127.0.0.1:49570 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:60729 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:60729 [200]: GET /login.php
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:60729 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:64192 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:64192 [200]: GET /css/style.css
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:64192 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:55550 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:55550 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:55550 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:49920 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:49920 [200]: GET /register.php
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:49920 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:53021 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:53021 [200]: GET /css/style.css
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:53021 Closing
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:63592 Accepted
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:63592 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:30 2026] 127.0.0.1:63592 Closing
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:57824 Accepted
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:57824 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Findex.php
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:57824 Closing
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:55612 Accepted
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:51505 Accepted
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:55612 [200]: GET /admin/index.php
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:55612 Closing
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:51505 [200]: GET /css/style.css
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:51505 Closing
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:53222 Accepted
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:53222 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:31 2026] 127.0.0.1:53222 Closing
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:59197 Accepted
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:59197 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Fedit.php%3Fid%3D1
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:59197 Closing
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64517 Accepted
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64517 [200]: GET /admin/edit.php?id=1
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64517 Closing
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:60615 Accepted
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:60615 [200]: GET /css/style.css
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:60615 Closing
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64673 Accepted
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64673 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:32 2026] 127.0.0.1:64673 Closing
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:54300 Accepted
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:54300 [302]: GET /__screenshot.php?token=0f49f9c22140433da1218a4612f28fba&to=admin%2Fcomments.php%3Fstatus%3Dpending
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:54300 Closing
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58226 Accepted
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58226 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58226 Closing
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:51502 Accepted
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:51502 [200]: GET /css/style.css
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:51502 Closing
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58633 Accepted
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58633 [200]: GET /favicon.ico
+[Wed Dec  9 17:24:33 2026] 127.0.0.1:58633 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50164 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50164 [200]: GET /index.php
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50164 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50166 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50166 [200]: GET /index.php?page=2
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50166 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50168 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50168 [200]: GET /index.php?page=3
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50168 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50170 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50170 [200]: GET /index.php?genre=1
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50170 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50172 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50172 [200]: GET /index.php?author=5
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50172 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50174 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50174 [200]: GET /index.php?publisher=5
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50174 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50176 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50176 [200]: GET /index.php?year_min=2000
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50176 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50178 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50178 [200]: GET /index.php?q=%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D0%BE
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50178 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50180 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50180 [200]: GET /index.php?sort=price&dir=desc
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50180 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50182 Accepted
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50182 [200]: GET /index.php?sort=year&dir=asc
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50182 Closing
+[Wed Dec  9 17:26:11 2026] 127.0.0.1:50184 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50184 [200]: GET /index.php?year_min=1900&year_max=2000&sort=price&dir=asc
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50184 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50186 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50186 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50186 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50188 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50188 [200]: GET /book.php?id=9
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50188 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50190 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50190 [404]: GET /book.php?id=99999
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50190 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50192 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50192 [302]: GET /admin/index.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50192 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50193 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50193 [200]: GET /login.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50193 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50194 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50194 [200]: GET /register.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50194 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50195 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50195 [200]: POST /register.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50195 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50196 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50196 [200]: POST /register.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50196 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50198 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50198 [200]: POST /register.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50198 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50200 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50200 [302]: POST /register.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50200 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50202 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50202 [200]: GET /login.php?login=qa_20261209_172611
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50202 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50203 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50203 [302]: POST /login.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50203 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50205 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50205 [200]: GET /index.php
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50205 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50207 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50207 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50207 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50209 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50209 [302]: POST /book.php?id=1
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50209 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50211 Accepted
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50211 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50211 Closing
+[Wed Dec  9 17:26:12 2026] 127.0.0.1:50213 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50213 [302]: GET /admin/comments.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50213 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50215 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50215 [302]: GET /login.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50215 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50218 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50218 [200]: GET /index.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50218 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50220 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50220 [200]: GET /login.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50220 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50221 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50221 [302]: POST /login.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50221 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50223 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50223 [200]: GET /admin/index.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50223 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50225 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50225 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50225 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50227 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50227 [302]: POST /admin/comments.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50227 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50229 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50229 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50229 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50231 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50231 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50231 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50233 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50233 [200]: GET /admin/edit.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50233 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50235 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50235 [200]: POST /admin/edit.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50235 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50237 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50237 [302]: POST /admin/edit.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50237 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50239 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50239 [200]: GET /admin/index.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50239 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50241 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50241 [200]: GET /book.php?id=16
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50241 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50243 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50243 [200]: GET /admin/edit.php?id=16
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50243 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50245 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50245 [200]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50245 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50247 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50247 [302]: POST /admin/edit.php?id=16
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50247 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50249 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50249 [200]: GET /admin/index.php
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50249 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50251 Accepted
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50251 [200]: GET /book.php?id=16
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50251 Closing
+[Wed Dec  9 17:26:13 2026] 127.0.0.1:50253 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50253 [405]: GET /admin/delete.php?id=16
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50253 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50255 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50255 [302]: POST /admin/delete.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50255 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50257 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50257 [200]: GET /admin/index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50257 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50259 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50259 [404]: GET /book.php?id=16
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50259 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50261 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50261 [403]: POST /admin/delete.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50261 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50263 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50263 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50263 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50265 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50265 [200]: GET /book.php?id=2
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50265 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50267 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50267 [302]: POST /book.php?id=2
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50267 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50269 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50269 [200]: GET /book.php?id=2
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50269 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50271 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50271 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50271 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50273 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50273 [302]: POST /admin/comments.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50273 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50275 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50275 [200]: GET /admin/comments.php?status=pending
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50275 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50277 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50277 [200]: GET /book.php?id=2
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50277 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50279 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50279 [200]: GET /admin/index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50279 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50281 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50281 [302]: POST /logout.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50281 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50282 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50282 [200]: GET /index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50282 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50284 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50284 [302]: GET /admin/index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50284 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50285 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50285 [200]: GET /login.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50285 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50286 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50286 [200]: GET /index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50286 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50288 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50288 [302]: POST /logout.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50288 Closing
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50289 Accepted
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50289 [200]: GET /index.php
+[Wed Dec  9 17:26:14 2026] 127.0.0.1:50289 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50298 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50298 [200]: GET /index.php
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50298 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50300 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50300 [200]: GET /index.php?genre=1&sort=price&dir=desc&page=1
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50300 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50302 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50302 [200]: GET /book.php?id=1
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50302 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50304 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50304 [200]: GET /login.php
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50304 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50305 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50305 [200]: GET /register.php
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50305 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50306 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50306 [200]: GET /css/style.css
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50306 Closing
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50307 Accepted
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50307 [200]: GET /__screenshot.php
+[Wed Dec  9 17:26:26 2026] 127.0.0.1:50307 Closing
+[Wed Dec  9 17:26:36 2026] 127.0.0.1:50311 Accepted
+[Wed Dec  9 17:26:37 2026] 127.0.0.1:50311 [200]: GET /__screenshot.php
+[Wed Dec  9 17:26:37 2026] 127.0.0.1:50311 Closing
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63782 Accepted
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63782 [200]: GET /__screenshot.php
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63782 Closing
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63784 Accepted
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63784 [200]: GET /nonexistent.php
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63784 Closing
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63786 Accepted
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63786 [200]: GET /nonexistent.css
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63786 Closing
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63788 Accepted
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63788 [302]: GET /admin/__x.php
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63788 Closing
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63789 Accepted
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63789 [200]: GET /login.php
+[Wed Dec  9 17:26:43 2026] 127.0.0.1:63789 Closing

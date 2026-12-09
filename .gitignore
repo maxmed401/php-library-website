@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+site/tmp/
+.DS_Store
